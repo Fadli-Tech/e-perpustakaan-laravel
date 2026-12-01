@@ -1,4 +1,4 @@
-# Sistem Informasi E-Perpustakaan Kampus & Modul Praktikum Pemrograman Web 2
+﻿# Sistem Informasi E-Perpustakaan Kampus & Modul Praktikum Pemrograman Web 2
 
 Aplikasi web berbasis **Laravel** yang dikembangkan sebagai proyek praktikum mata kuliah **Pemrograman Web 2**. Proyek ini mencakup pengelolaan autentikasi multi-role, REST API katalog buku, *Quality Assurance* (*error handling* `try-catch`, halaman 404 kustom, *automated testing* PHPUnit), pelaporan dokumen PDF & Excel/CSV, serta manajemen kode menggunakan Git & GitHub.
 
@@ -7,7 +7,7 @@ Aplikasi web berbasis **Laravel** yang dikembangkan sebagai proyek praktikum mat
 * **Nama Lengkap:** Fadli Dzil Ikhrom Rodi
 * **NIM:** 231011400736
 * **Kelas:** 07TPLP017
-* **Program Studi:** Teknik Informatika — Universitas Pamulang
+* **Program Studi:** Teknik Informatika â€” Universitas Pamulang
 
 ## Daftar Fitur Utama
 
@@ -21,7 +21,7 @@ Aplikasi web berbasis **Laravel** yang dikembangkan sebagai proyek praktikum mat
 
 1. Kloning repositori ini ke folder server lokal (Laragon/XAMPP):
    ```bash
-   git clone [https://github.com/Fadli-Tech/e-perpustakaan-laravel.git](https://github.com/Fadli-Tech/e-perpustakaan-laravel.git)
+   git clone https://github.com/Fadli-Tech/e-perpustakaan-laravel.git
    cd e-perpustakaan-laravel
    ```
 2. Instal dependensi PHP menggunakan Composer:
