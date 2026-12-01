@@ -59,6 +59,16 @@
     <script>
         const API_URL = '/api/buku';
 
+        // Mitigasi DOM-based XSS: mengubah karakter HTML berbahaya menjadi entitas teks biasa
+        function escapeHtml(teks) {
+            return String(teks ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
         function tampilkanPesan(teks, sukses = true) {
             const box = document.getElementById('kotakPesan');
             box.style.display = 'block';
@@ -81,12 +91,12 @@
             json.data.forEach(buku => {
                 tbody.innerHTML += `
                     <tr>
-                        <td><b>${buku.kode_buku}</b></td>
-                        <td>${buku.judul_buku}</td>
-                        <td>${buku.penulis}</td>
-                        <td>${buku.stok} Eks</td>
+                        <td><b>${escapeHtml(buku.kode_buku)}</b></td>
+                        <td>${escapeHtml(buku.judul_buku)}</td>
+                        <td>${escapeHtml(buku.penulis)}</td>
+                        <td>${escapeHtml(buku.stok)} Eks</td>
                         <td>
-                            <button class="btn-hapus" onclick="hapusBuku(${buku.id})">Hapus (DELETE)</button>
+                            <button class="btn-hapus" onclick="hapusBuku(${Number(buku.id)})">Hapus (DELETE)</button>
                         </td>
                     </tr>
                 `;

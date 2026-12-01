@@ -4,6 +4,11 @@ use Illuminate\Support\Facades\Route;
 use Pertemuan13\Latihan\MataKuliahController;
 use Pertemuan13\Tugas\LaboratoriumController;
 
+// Portal Utama Praktikum
+Route::get('/portal', function () {
+    return view('portal');
+});
+
 // Menu Pertemuan 13
 Route::get('/pertemuan-13', function () {
     return view('Pertemuan13.index');

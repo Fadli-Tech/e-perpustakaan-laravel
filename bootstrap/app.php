@@ -13,7 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->alias([
-            'role' => \Pertemuan14\CekRole::class,
+            'role' => \App\Http\Middleware\CekRole::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
