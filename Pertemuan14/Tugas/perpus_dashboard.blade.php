@@ -31,6 +31,8 @@
             <h4>Menu Pengujian Hak Akses E-Perpustakaan:</h4>
             <a href="{{ url('/perpus/kelola-buku') }}" class="btn">Kelola Buku (Khusus Pustakawan)</a>
             <a href="{{ url('/perpus/pinjam-buku') }}" class="btn">Pinjam Buku (Khusus Anggota)</a>
+            <a href="{{ url('/perpus/katalog-api') }}" class="btn">Katalog Buku (API)</a>
+            <a href="{{ url('/perpus/laporan') }}" class="btn">Laporan Inventaris (PDF/Excel)</a>
         </div>
 
         <form method="POST" action="{{ url('/perpus/logout') }}">
