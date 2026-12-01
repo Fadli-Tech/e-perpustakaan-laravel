@@ -27,6 +27,7 @@
         @endif
 
         <a href="{{ url('/uji-nilai') }}" class="btn">&laquo; Kembali ke Halaman Kalkulator Nilai</a>
+        <a href="{{ url('/perpus/dashboard') }}" class="btn">Dashboard E-Perpustakaan</a>
     </div>
 </body>
 </html>
